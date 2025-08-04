@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    # crates
+    "crates/gui",
+    # entrypoints
+    "entrypoints/desktop",
+    "entrypoints/android_app/src/main/rust",
+]
+
+[workspace.dependencies]
+# expose create entrypoints to the workspace to import it in the entrypoints
+gui = { path = "crates/gui" }
+
+
+[profile.dev]
+opt-level = 1

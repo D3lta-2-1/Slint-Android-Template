@@ -1,0 +1,19 @@
+import { AboutSlint, Button, VerticalBox, LineEdit } from "std-widgets.slint";
+
+export component App inherits Window {
+    VerticalBox {
+        alignment: start;
+        Text {
+            text: "Hello World!";
+            font-size: 24px;
+            horizontal-alignment: center;
+        }
+        AboutSlint {
+            preferred-height: 150px;
+        }
+        HorizontalLayout { alignment: center; Button { text: "OK!"; } }
+        LineEdit {
+            placeholder-text: "need to write something ?";
+        }
+    }
+}
